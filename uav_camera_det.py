@@ -27,7 +27,7 @@ except Exception:  # keep the node working if the probe (or psutil/pynvml) is ab
 
 # OpenTelemetry — set up at module load so RequestsInstrumentor wraps every
 # outbound POST. The W3C traceparent header is injected automatically, so the
-# backend's /receive_detection span chains to ours.
+# data aggregation service's /receive_detection span chains to ours.
 from opentelemetry import context as otel_context
 from opentelemetry import trace
 from opentelemetry.sdk.resources import Resource
@@ -72,10 +72,10 @@ DETECTION_RETRY_BACKOFF_S = float(os.getenv("SAR_DETECTION_RETRY_BACKOFF_S", "1"
 
 
 def _stamp_peer_service(span, request):
-    """Mark backend-bound HTTP client spans as a cross-tier edge.
+    """Mark HTTP client spans to the data aggregation service as a cross-tier edge.
 
-    Same idiom as perception_loop.py: the drone (edge) posting to the backend
-    (cloud) is a genuine cross-tier interaction, and stamping peer.service is
+    Same idiom as perception_loop.py: the drone (edge) posting to the data
+    aggregation service (cloud) is a genuine cross-tier interaction, and stamping peer.service is
     what makes the normalizer treat it as an m_con edge. Without it every one
     of these spans is skipped for want of a target -- which is why the whole
     detection firehose contributed nothing to connectivity while m_con rested
@@ -91,7 +91,7 @@ def _stamp_peer_service(span, request):
         if span is not None and BACKEND_ORIGIN and str(
             getattr(request, "url", "")
         ).startswith(BACKEND_ORIGIN):
-            span.set_attribute("peer.service", "backend_service")
+            span.set_attribute("peer.service", "data_aggregation_service")
     except Exception:  # never let telemetry tagging break a send
         pass
 

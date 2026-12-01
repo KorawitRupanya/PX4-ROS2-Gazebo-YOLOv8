@@ -1,0 +1,25 @@
+This repository is a fork of monemati/PX4-ROS2-Gazebo-YOLOv8 (Mostafa Nemati),
+by way of nguu0123/PX4-ROS2-Gazebo-YOLOv8, used by rdsea/lahis.
+
+Neither upstream repository declares a licence, so their code is all rights reserved
+by its authors by default. A licence has been asked for; rdsea/lahis replaces the
+parts it uses if none is given.
+
+  uav_camera_det.py         upstream, itself based on the ROS 2 webcam subscriber
+                            example of Addison Sears-Collins (automaticaddison.com);
+                            changed for rdsea/lahis
+  Dockerfile                upstream, changed by nguu0123
+  px4_ros2_gazebo.yml       upstream, changed by nguu0123
+  worlds/                   upstream; default.sdf changed by nguu0123
+  KeyPressModule.py,
+  keyboard-mavsdk-test.py   upstream, not used by rdsea/lahis
+  README.md                 upstream, with a fork note on top
+  models/, models_docker/   Gazebo Fuel models (OpenRobotics, CC0 1.0); see NOTICE.md
+                            in each folder
+  fly_mission.py, fly_to.py,
+  gen_scoped_camera_models.sh
+                            written for rdsea/lahis (Apache-2.0); its copies are current
+  .gitignore                written for this fork
+
+The detection node uses Ultralytics YOLOv8 (AGPL-3.0), installed when the image is
+built, together with the model weights.

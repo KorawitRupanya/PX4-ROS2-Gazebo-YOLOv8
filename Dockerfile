@@ -1,3 +1,8 @@
+# Reused file. From the Dockerfile of monemati/PX4-ROS2-Gazebo-YOLOv8 (Mostafa
+# Nemati, 2024), changed in the fork nguu0123/PX4-ROS2-Gazebo-YOLOv8 (ROS 2 Humble
+# install, image build fixes). Neither upstream repository declares a licence, so
+# their code is all rights reserved by its authors; a licence has been asked for.
+
 # Use the official ROS2 base image base including developing tools
 FROM ubuntu:jammy
 

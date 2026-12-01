@@ -1,3 +1,7 @@
+<!-- Reused file. A Gazebo world from monemati/PX4-ROS2-Gazebo-YOLOv8 (Mostafa Nemati, 2023);
+     the fork nguu0123/PX4-ROS2-Gazebo-YOLOv8 added the NavSat plugin. The upstream
+     declares no licence, so it is all rights reserved by its authors; a licence has
+     been asked for. The models it places are listed in models/NOTICE.md. -->
 <sdf version='1.9'>
   <world name='default'>
     <physics type="ode">

@@ -1,3 +1,12 @@
+> **A fork used by [rdsea/lahis](https://github.com/rdsea/lahis).** It comes from
+> [monemati/PX4-ROS2-Gazebo-YOLOv8](https://github.com/monemati/PX4-ROS2-Gazebo-YOLOv8) (Mostafa Nemati) by way of
+> [nguu0123/PX4-ROS2-Gazebo-YOLOv8](https://github.com/nguu0123/PX4-ROS2-Gazebo-YOLOv8).
+> rdsea/lahis uses the detection node `uav_camera_det.py` (changed for it) and the drone
+> container (`Dockerfile`, `px4_ros2_gazebo.yml`, `models/`, `models_docker/`, `worlds/`).
+> Each of those files says where it comes from; see `NOTICE`. `fly_mission.py`, `fly_to.py`
+> and `gen_scoped_camera_models.sh` were written for rdsea/lahis, which keeps their
+> current versions and mounts them into the container.
+
 # PX4-ROS2-Gazebo-YOLOv8
 
 Aerial Object Detection using a Drone with PX4 Autopilot and ROS 2. PX4 SITL and Gazebo Garden used for Simulation. YOLOv8 used for Object Detection.

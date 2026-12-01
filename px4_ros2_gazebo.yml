@@ -1,3 +1,8 @@
+# Reused file. From monemati/PX4-ROS2-Gazebo-YOLOv8 (Mostafa Nemati, 2024); the fork
+# nguu0123/PX4-ROS2-Gazebo-YOLOv8 commented out the windows it does not use. Neither
+# upstream repository declares a licence, so their code is all rights reserved by
+# its authors; a licence has been asked for.
+
 # ~/.config/tmuxinator/px4_ros2_gazebo.yml
 name: px4_ros2_gazebo
 root: /root

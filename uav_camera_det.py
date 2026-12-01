@@ -1,3 +1,15 @@
+# Reused code. Started from uav_camera_det.py of monemati/PX4-ROS2-Gazebo-YOLOv8
+# (Mostafa Nemati, 2023), which is based on the ROS 2 webcam subscriber example of
+# Addison Sears-Collins (https://automaticaddison.com), by way of the fork
+# nguu0123/PX4-ROS2-Gazebo-YOLOv8. Neither upstream repository declares a licence,
+# so their code is all rights reserved by its authors; a licence has been asked for.
+# rdsea/lahis replaces this node if none is given.
+# Kept from upstream: subscribing to the drone's camera and running YOLOv8 on each
+# frame.
+# Added for rdsea/lahis (SAR laHIS): posting each frame's detections with the
+# drone's pose to the data aggregation service, OpenTelemetry tracing, one node per
+# drone in a swarm, a buffered sender, resource attributes on each frame.
+
 import rclpy
 from rclpy.node import Node
 from rclpy.qos import (

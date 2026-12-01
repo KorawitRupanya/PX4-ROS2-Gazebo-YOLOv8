@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Reused file. A Gazebo world from monemati/PX4-ROS2-Gazebo-YOLOv8 (Mostafa Nemati, 2024);
+     it is the world the drone container installs as PX4's default. The upstream
+     declares no licence, so it is all rights reserved by its authors; a licence has
+     been asked for. The models it places are listed in models/NOTICE.md. -->
 <sdf version="1.9">
   <world name="default">
     <physics type="ode">

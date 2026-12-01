@@ -1,3 +1,7 @@
+# Reused file, from monemati/PX4-ROS2-Gazebo-YOLOv8 (Mostafa Nemati, 2023); not used
+# by rdsea/lahis. Neither upstream repository declares a licence, so their code is
+# all rights reserved by its authors; a licence has been asked for.
+
 import pygame
 
 def init():
